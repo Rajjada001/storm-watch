@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Agent run logs (generated data)
+runs/
+
+# Test browser output
+.playwright-mcp/
